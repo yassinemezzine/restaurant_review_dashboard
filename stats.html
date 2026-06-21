@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Review Dashboard | Statistics</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="js/data.js" defer></script><script src="js/storage.js" defer></script><script src="js/main.js" defer></script><script src="js/charts.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="nav-wrap" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span class="brand-mark">RR</span><span>ReviewScope</span></a><button class="menu-toggle" aria-label="Open navigation">☰</button>
+    <div class="nav-links"><a href="index.html">Home</a><a href="manage.html">Manage Data</a><a href="search.html">Search</a><a href="stats.html">Statistics</a><a href="about.html">About</a></div><button class="theme-toggle" aria-label="Switch theme">🌙</button>
+  </nav></header>
+  <main class="container">
+    <div class="page-head"><div><p class="eyebrow">Dynamic data visualization</p><h1>Statistics & Charts</h1><p class="muted">Every chart reads the latest restaurant data from localStorage.</p></div><div class="actions"><button class="btn" id="refreshCharts">↻ Refresh charts</button></div></div>
+    <div id="chartError" class="message"></div>
+    <section class="grid stats-grid">
+      <article class="card stat-card"><div class="stat-label">Average price</div><div class="stat-value" id="statsAvgPrice">—</div></article>
+      <article class="card stat-card"><div class="stat-label">Reliable records</div><div class="stat-value" id="statsReliable">—</div></article>
+      <article class="card stat-card"><div class="stat-label">Top cuisine</div><div class="stat-value" id="statsTopCuisine" style="font-size:1.45rem">—</div></article>
+      <article class="card stat-card"><div class="stat-label">Last refreshed</div><div class="stat-value" id="statsLatest" style="font-size:1.45rem">—</div></article>
+    </section>
+    <section class="section grid chart-grid">
+      <article class="card chart-card"><h2>Average rating by cuisine</h2><p class="muted">Bar chart comparing all ten cuisine types.</p><div class="chart-container"><canvas id="cuisineChart"></canvas></div></article>
+      <article class="card chart-card"><h2>Restaurants by city</h2><p class="muted">Pie chart showing geographic distribution.</p><div class="chart-container"><canvas id="cityChart"></canvas></div></article>
+      <article class="card chart-card wide"><h2>Average rating by visit month</h2><p class="muted">Line chart showing how ratings change throughout 2026.</p><div class="chart-container"><canvas id="monthChart"></canvas></div></article>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><span>© <span id="currentYear"></span> MEZZINE YASSINE</span><span>Charts created with Chart.js</span></div></footer>
+</body>
+</html>

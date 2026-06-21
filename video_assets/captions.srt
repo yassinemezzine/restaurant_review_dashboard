@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:20,000
+Restaurant Review Dashboard — MEZZINE YASSINE — Student ID 20230950
+
+2
+00:00:20,000 --> 00:00:40,000
+This browser-only project uses HTML, CSS, JavaScript, Chart.js, and localStorage.
+
+3
+00:00:40,000 --> 00:01:00,000
+The initial dataset contains exactly 950 records, based on the last three digits of my student ID.
+
+4
+00:01:00,000 --> 00:01:20,000
+Five responsive pages share a navigation menu and a saved light or dark theme.
+
+5
+00:01:20,000 --> 00:01:40,000
+The Data Management page supports adding records with validation and automatic business rules.
+
+6
+00:01:40,000 --> 00:02:00,000
+Existing records can be edited, and statuses are recalculated before saving.
+
+7
+00:02:00,000 --> 00:02:20,000
+Records can also be deleted. The current array is saved as JSON in browser localStorage.
+
+8
+00:02:20,000 --> 00:02:40,000
+The Search page searches restaurant name, city, or cuisine across all current records.
+
+9
+00:02:40,000 --> 00:03:00,000
+City, cuisine, recommendation, and confidence filters can be combined with numeric sorting.
+
+10
+00:03:00,000 --> 00:03:20,000
+The Statistics page reads fresh data and calculates useful summary values.
+
+11
+00:03:20,000 --> 00:03:40,000
+Chart.js displays average rating by cuisine, records by city, and average rating by month.
+
+12
+00:03:40,000 --> 00:04:00,000
+The About page explains the rules, technology, timeline, and conclusion. Thank you.
+

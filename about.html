@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Review Dashboard | About</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script><script src="js/storage.js" defer></script><script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="nav-wrap" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span class="brand-mark">RR</span><span>ReviewScope</span></a><button class="menu-toggle" aria-label="Open navigation">☰</button>
+    <div class="nav-links"><a href="index.html">Home</a><a href="manage.html">Manage Data</a><a href="search.html">Search</a><a href="stats.html">Statistics</a><a href="about.html">About</a></div><button class="theme-toggle" aria-label="Switch theme">🌙</button>
+  </nav></header>
+  <main class="container">
+    <div class="page-head"><div><p class="eyebrow">Project documentation</p><h1>About the Project</h1><p class="muted">A clear summary of the purpose, dataset, rules, technology, and development process.</p></div><a class="btn" href="index.html">← Back to home</a></div>
+    <section class="grid about-grid">
+      <article class="card"><h2>Student & project</h2><ul class="list-clean"><li><strong>Student:</strong> MEZZINE YASSINE</li><li><strong>Student ID:</strong> 20230950</li><li><strong>Course:</strong> Web Design Program</li><li><strong>Topic:</strong> Restaurant Review Dashboard</li><li><strong>Assigned:</strong> 08/06/2026</li><li><strong>Final preparation:</strong> 20/06/2026</li></ul></article>
+      <article class="card"><h2>Objective</h2><p>The objective is to build an interactive web application that turns a large restaurant review dataset into useful information. Users can maintain the data, quickly find records, compare results, and understand trends through charts.</article>
+      <article class="card"><h2>Dataset explanation</h2><p>The application begins with exactly <strong>950 realistic fake records</strong>. This number comes from the last three digits of student ID 20230950. Each record contains identity, location, cuisine, rating, review volume, price, quality scores, visit date, recommendation, and confidence fields.</p></article>
+      <article class="card"><h2>Technology used</h2><ul class="list-clean"><li>HTML5 for five semantic pages</li><li>External CSS with Grid, Flexbox, responsive breakpoints, and themes</li><li>JavaScript for DOM updates, events, validation, CRUD, search, sorting, and filtering</li><li>localStorage for persistent browser data</li><li><a href="https://www.chartjs.org/" target="_blank" rel="noopener">Chart.js official website</a> for three interactive charts</li></ul></article>
+    </section>
+    <section class="section"><div class="section-heading"><div><p class="eyebrow">Automatic logic</p><h2>Business rules</h2></div></div>
+      <div class="grid rule-grid">
+        <article class="card"><h3>1. Rating validation</h3><p>A rating must remain between 1.0 and 5.0. Invalid values display a message and are not saved.</p></article>
+        <article class="card"><h3>2. Recommendation</h3><p>Below 3.0 is Not Recommended, 3.0–3.9 is Average, and 4.0–5.0 is Recommended.</p></article>
+        <article class="card"><h3>3. Confidence</h3><p>Fewer than 50 reviews creates Low Confidence. A record with at least 50 reviews is Reliable.</p></article>
+      </div>
+    </section>
+    <section class="section card"><h2>Development timeline</h2><div class="timeline">
+      <div class="timeline-item"><strong>08/06/2026</strong><p class="muted">Requirements analyzed and restaurant dashboard topic selected.</p></div>
+      <div class="timeline-item"><strong>10/06/2026</strong><p class="muted">Five HTML pages, navigation, layout, and visual theme created.</p></div>
+      <div class="timeline-item"><strong>12/06/2026</strong><p class="muted">Dataset of 950 records generated and connected.</p></div>
+      <div class="timeline-item"><strong>16/06/2026</strong><p class="muted">CRUD, localStorage, validation, and business rules completed.</p></div>
+      <div class="timeline-item"><strong>18/06/2026</strong><p class="muted">Search, filter, sorting, and result pagination completed.</p></div>
+      <div class="timeline-item"><strong>20/06/2026</strong><p class="muted">Charts, testing, report, and demo preparation completed.</p></div>
+    </div></section>
+  </main>
+  <footer><div class="footer-inner"><span>© <span id="currentYear"></span> MEZZINE YASSINE</span><span>Prepared for final submission</span></div></footer>
+</body>
+</html>

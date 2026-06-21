@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Review Dashboard | Search</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script><script src="js/storage.js" defer></script><script src="js/main.js" defer></script><script src="js/search.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="nav-wrap" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span class="brand-mark">RR</span><span>ReviewScope</span></a><button class="menu-toggle" aria-label="Open navigation">☰</button>
+    <div class="nav-links"><a href="index.html">Home</a><a href="manage.html">Manage Data</a><a href="search.html">Search</a><a href="stats.html">Statistics</a><a href="about.html">About</a></div><button class="theme-toggle" aria-label="Switch theme">🌙</button>
+  </nav></header>
+  <main class="container">
+    <div class="page-head"><div><p class="eyebrow">Explore all 950 records</p><h1>Search, Filter & Sort</h1><p class="muted">Combine multiple controls to compare restaurants and discover useful patterns.</p></div></div>
+    <section class="card">
+      <div class="grid filters-grid">
+        <div class="field"><label for="searchInput">Search</label><input class="filter-control" id="searchInput" placeholder="Name, city, or cuisine"></div>
+        <div class="field"><label for="filterCity">City</label><select class="filter-control" id="filterCity"><option value="">All cities</option></select></div>
+        <div class="field"><label for="filterCuisine">Cuisine</label><select class="filter-control" id="filterCuisine"><option value="">All cuisines</option></select></div>
+        <div class="field"><label for="filterRecommendation">Recommendation</label><select class="filter-control" id="filterRecommendation"><option value="">All statuses</option><option>Recommended</option><option>Average</option><option>Not Recommended</option></select></div>
+        <div class="field"><label for="filterConfidence">Confidence</label><select class="filter-control" id="filterConfidence"><option value="">All confidence levels</option><option>Reliable</option><option>Low Confidence</option></select></div>
+        <div class="field"><label for="sortField">Sort by</label><select class="filter-control" id="sortField"><option value="">Original order</option><option value="rating">Rating</option><option value="averagePrice">Average price</option><option value="reviewCount">Review count</option></select></div>
+        <div class="field"><label for="sortDirection">Direction</label><select id="sortDirection"><option value="desc">Descending</option><option value="asc">Ascending</option></select></div>
+        <div class="filter-actions"><button class="btn secondary" id="clearFilters">Clear filters</button></div>
+      </div>
+    </section>
+    <div class="results-summary"><h2><span id="matchingCount">950</span> matching records</h2><span class="muted">25 records per page</span></div>
+    <section class="card">
+      <div class="table-wrap"><table>
+        <thead><tr><th>ID</th><th>Restaurant</th><th>City</th><th>Cuisine</th><th>Rating</th><th>Reviews</th><th>Price</th><th>Service</th><th>Food</th><th>Recommendation</th><th>Confidence</th></tr></thead>
+        <tbody id="searchTableBody"></tbody>
+      </table></div>
+      <div class="pagination"><button class="btn secondary" id="previousPage">← Previous</button><strong id="pageStatus">Page 1</strong><button class="btn secondary" id="nextPage">Next →</button></div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><span>© <span id="currentYear"></span> MEZZINE YASSINE</span><span>Instant client-side filtering</span></div></footer>
+</body>
+</html>
